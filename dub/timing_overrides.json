@@ -1,0 +1,11 @@
+{
+ "_comment": "Manual timing fixes applied after automatic alignment. Times in seconds of the English VO file. voiced=false: subtitle-only line, nothing to dub. check=true: verify by ear.",
+ "Opening/VO_Opening_Intro|Prologue/Opening/Subt_PrologueOpening_24_Plu": {"start": 215.85, "end": 216.8, "note": "Whisper heard 'Uh-huh'; energy burst"},
+ "Ending/VO_Ending_Outro|Ending/Outro/Subt_EndingOutro_01_Sin": {"start": 24.35, "end": 25.25, "note": "quiet line before 'It is your song to sing'; energy bursts"},
+ "Voice/VO_VoiceWrapup_Plu|Voice/Wrapup/Subt_VoiceWrapup_01": {"start": 0.75, "end": 1.3, "note": "merged by Whisper into 'My brave helpers'; same as Sin 0.78-1.34"},
+ "Voice/VO_VoiceWrapup_Plu|Voice/Wrapup/Subt_VoiceWrapup_02_Plu": {"start": 1.33},
+ "Grandpa/VO_GrandpaLetter|Memories/Letter/Subt_MemoriesLetter_01": {"voiced": false, "note": "digital silence (-96 dB) before first spoken line"},
+ "Lovers/VO_MeetGohar_Sin|Lovers/MeetGohar/Subt_LoversMeetGohar_01": {"start": 3.01, "note": "VAD segment start, 'Oh' not recognized"},
+ "Lovers/VO_MeetGohar_Plu|Lovers/MeetGohar/Subt_LoversMeetGohar_01": {"start": 3.01, "note": "VAD segment start, 'Oh' not recognized"},
+ "Ending/VO_Ending_Door|Ending/Door/Subt_EndingDoor_01": {"start": 42.45, "end": 51.02, "check": true, "note": "slow line with long pauses; loud non-speech before 42.2"}
+}

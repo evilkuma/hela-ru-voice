@@ -1,0 +1,15 @@
+{
+ "_comment": "Cutscene voices (speaker from dub_script). speaker = XTTS built-in voice; {\"ref\": name} would clone dub/refs/<name>.wav.",
+ "Witch": {
+  "speaker": "Claribel Dervla"
+ },
+ "Gohar": {
+  "speaker": "Szofi Granger"
+ },
+ "Holger": {
+  "speaker": "Damien Black"
+ },
+ "Jesper": {
+  "speaker": "Luis Moray"
+ }
+}

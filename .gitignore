@@ -1,0 +1,22 @@
+# Allow-list: everything is ignored except our own source, so extracted game
+# files, original voices, generated audio and binaries can't be committed by accident.
+*
+!*/
+
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD_PARTY.md
+!/requirements.txt
+!/docs/*.md
+!/scripts/*.py
+!/scripts/*.ps1
+!/tools/radadec/*.cpp
+!/tools/ue4ss/mods.txt
+!/tools/ue4ss/HelaRUDialogue/Scripts/*.lua
+!/ue/Hela/Hela.uproject
+!/ue/Hela/Config/DefaultGame.ini
+!/ue/Hela/Config/DefaultEngine.ini
+!/dialogue/voices.json
+!/dub/timing_overrides.json
+!/dub/voices.json

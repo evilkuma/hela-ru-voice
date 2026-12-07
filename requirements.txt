@@ -1,0 +1,8 @@
+# Install PyTorch first, with the CUDA build for your GPU, for example:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+numpy
+soundfile
+six
+faster-whisper==1.2.1
+coqui-tts[codec]==0.28.0
+transformers>=4.57,<5
